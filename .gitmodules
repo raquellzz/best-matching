@@ -1,0 +1,6 @@
+[submodule "java-implementation"]
+	path = java-implementation
+	url = https://github.com/raquellzz/best-matching-java.git
+[submodule "zig-implementation"]
+	path = zig-implementation
+	url = https://github.com/raquellzz/best-matching-zig.git
